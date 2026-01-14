@@ -1,0 +1,8 @@
+
+{
+  "name": "Cyber Bit Byte - Premium Tech Solutions",
+  "description": "Dhaka's leading computer hardware and IT services provider. Cyber Bit Byte delivers innovative software solutions and high-end computer hardware.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
